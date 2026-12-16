@@ -6,7 +6,7 @@ from threading import Lock
 from fastapi import FastAPI, HTTPException
 from fastapi.staticfiles import StaticFiles
 
-from .config import REPORT, ROOT
+from .config import BENCHMARK, REPORT, ROOT
 from .corpus import active_corpus
 from .retrieval import Retriever
 from .schemas import SearchRequest
@@ -43,9 +43,10 @@ def ask(request: SearchRequest):
 
 @app.get("/api/evaluation")
 def evaluation():
-    if not REPORT.is_file():
+    path = REPORT if REPORT.is_file() else BENCHMARK
+    if not path.is_file():
         return {"available": False}
-    return {"available": True, **json.loads(REPORT.read_text(encoding="utf-8"))}
+    return {"available": True, **json.loads(path.read_text(encoding="utf-8"))}
 
 
 app.mount("/", StaticFiles(directory=ROOT / "frontend", html=True), name="frontend")

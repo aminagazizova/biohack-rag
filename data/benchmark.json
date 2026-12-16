@@ -1,0 +1,4160 @@
+{
+  "corpus": "Резервные учебные карточки из работ №7–9",
+  "sha256": "f3325b0b3973b691a5acd902f2dcbd7261ac3aa3253428db6783309f71716963",
+  "chunks": 18,
+  "groups": [
+    {
+      "group": "lexical",
+      "selected": "hybrid",
+      "dev": [
+        {
+          "method": "dense",
+          "questions": 8,
+          "hit_at_1": 0.75,
+          "hit_at_3": 0.875,
+          "mrr_at_5": 0.84375,
+          "coverage_at_5": 1.0,
+          "ms": 17.35375
+        },
+        {
+          "method": "bm25",
+          "questions": 8,
+          "hit_at_1": 0.625,
+          "hit_at_3": 0.875,
+          "mrr_at_5": 0.75,
+          "coverage_at_5": 0.875,
+          "ms": 0.21
+        },
+        {
+          "method": "bm25_lemma",
+          "questions": 8,
+          "hit_at_1": 0.5,
+          "hit_at_3": 0.625,
+          "mrr_at_5": 0.62292,
+          "coverage_at_5": 1.0,
+          "ms": 0.595
+        },
+        {
+          "method": "hybrid",
+          "questions": 8,
+          "hit_at_1": 0.625,
+          "hit_at_3": 1.0,
+          "mrr_at_5": 0.75,
+          "coverage_at_5": 1.0,
+          "ms": 16.5525
+        },
+        {
+          "method": "hybrid_lemma",
+          "questions": 8,
+          "hit_at_1": 0.75,
+          "hit_at_3": 0.875,
+          "mrr_at_5": 0.81667,
+          "coverage_at_5": 1.0,
+          "ms": 16.0525
+        }
+      ],
+      "test": [
+        {
+          "method": "hybrid",
+          "questions": 2,
+          "hit_at_1": 0.5,
+          "hit_at_3": 0.5,
+          "mrr_at_5": 0.5,
+          "coverage_at_5": 0.5,
+          "ms": 15.21
+        }
+      ]
+    },
+    {
+      "group": "rerank",
+      "selected": "hybrid_lemma+rerank@5",
+      "dev": [
+        {
+          "method": "dense@3",
+          "questions": 8,
+          "hit_at_1": 0.75,
+          "hit_at_3": 0.875,
+          "mrr_at_5": 0.8125,
+          "coverage_at_5": 0.875,
+          "ms": 23.945,
+          "candidate_coverage": 0.875
+        },
+        {
+          "method": "dense+rerank@3",
+          "questions": 8,
+          "hit_at_1": 0.75,
+          "hit_at_3": 0.875,
+          "mrr_at_5": 0.79167,
+          "coverage_at_5": 0.875,
+          "ms": 104.37875,
+          "candidate_coverage": 0.875
+        },
+        {
+          "method": "dense@5",
+          "questions": 8,
+          "hit_at_1": 0.75,
+          "hit_at_3": 0.875,
+          "mrr_at_5": 0.84375,
+          "coverage_at_5": 1.0,
+          "ms": 20.07875,
+          "candidate_coverage": 1.0
+        },
+        {
+          "method": "dense+rerank@5",
+          "questions": 8,
+          "hit_at_1": 0.75,
+          "hit_at_3": 1.0,
+          "mrr_at_5": 0.85417,
+          "coverage_at_5": 1.0,
+          "ms": 164.665,
+          "candidate_coverage": 1.0
+        },
+        {
+          "method": "dense@8",
+          "questions": 8,
+          "hit_at_1": 0.75,
+          "hit_at_3": 0.875,
+          "mrr_at_5": 0.84375,
+          "coverage_at_5": 1.0,
+          "ms": 24.175,
+          "candidate_coverage": 1.0
+        },
+        {
+          "method": "dense+rerank@8",
+          "questions": 8,
+          "hit_at_1": 0.75,
+          "hit_at_3": 1.0,
+          "mrr_at_5": 0.85417,
+          "coverage_at_5": 1.0,
+          "ms": 236.2775,
+          "candidate_coverage": 1.0
+        },
+        {
+          "method": "dense@12",
+          "questions": 8,
+          "hit_at_1": 0.75,
+          "hit_at_3": 0.875,
+          "mrr_at_5": 0.84375,
+          "coverage_at_5": 1.0,
+          "ms": 20.41,
+          "candidate_coverage": 1.0
+        },
+        {
+          "method": "dense+rerank@12",
+          "questions": 8,
+          "hit_at_1": 0.75,
+          "hit_at_3": 1.0,
+          "mrr_at_5": 0.85417,
+          "coverage_at_5": 1.0,
+          "ms": 340.86,
+          "candidate_coverage": 1.0
+        },
+        {
+          "method": "hybrid_lemma@3",
+          "questions": 8,
+          "hit_at_1": 0.75,
+          "hit_at_3": 0.875,
+          "mrr_at_5": 0.79167,
+          "coverage_at_5": 0.875,
+          "ms": 23.3825,
+          "candidate_coverage": 0.875
+        },
+        {
+          "method": "hybrid_lemma+rerank@3",
+          "questions": 8,
+          "hit_at_1": 0.75,
+          "hit_at_3": 0.875,
+          "mrr_at_5": 0.79167,
+          "coverage_at_5": 0.875,
+          "ms": 108.48625,
+          "candidate_coverage": 0.875
+        },
+        {
+          "method": "hybrid_lemma@5",
+          "questions": 8,
+          "hit_at_1": 0.75,
+          "hit_at_3": 0.875,
+          "mrr_at_5": 0.81667,
+          "coverage_at_5": 1.0,
+          "ms": 19.55625,
+          "candidate_coverage": 1.0
+        },
+        {
+          "method": "hybrid_lemma+rerank@5",
+          "questions": 8,
+          "hit_at_1": 0.75,
+          "hit_at_3": 1.0,
+          "mrr_at_5": 0.85417,
+          "coverage_at_5": 1.0,
+          "ms": 144.32375,
+          "candidate_coverage": 1.0
+        },
+        {
+          "method": "hybrid_lemma@8",
+          "questions": 8,
+          "hit_at_1": 0.75,
+          "hit_at_3": 0.875,
+          "mrr_at_5": 0.81667,
+          "coverage_at_5": 1.0,
+          "ms": 20.45875,
+          "candidate_coverage": 1.0
+        },
+        {
+          "method": "hybrid_lemma+rerank@8",
+          "questions": 8,
+          "hit_at_1": 0.75,
+          "hit_at_3": 1.0,
+          "mrr_at_5": 0.85417,
+          "coverage_at_5": 1.0,
+          "ms": 210.9225,
+          "candidate_coverage": 1.0
+        },
+        {
+          "method": "hybrid_lemma@12",
+          "questions": 8,
+          "hit_at_1": 0.75,
+          "hit_at_3": 0.875,
+          "mrr_at_5": 0.81667,
+          "coverage_at_5": 1.0,
+          "ms": 19.76625,
+          "candidate_coverage": 1.0
+        },
+        {
+          "method": "hybrid_lemma+rerank@12",
+          "questions": 8,
+          "hit_at_1": 0.75,
+          "hit_at_3": 1.0,
+          "mrr_at_5": 0.85417,
+          "coverage_at_5": 1.0,
+          "ms": 302.06625,
+          "candidate_coverage": 1.0
+        }
+      ],
+      "test": [
+        {
+          "method": "hybrid_lemma+rerank@5",
+          "questions": 2,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "mrr_at_5": 1.0,
+          "coverage_at_5": 1.0,
+          "ms": 177.65,
+          "candidate_coverage": 1.0
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "group": "lexical",
+      "method": "dense",
+      "id": "Q01",
+      "split": "dev",
+      "question": "На сколько минут кофеин сокращал общую продолжительность сна в метаанализе?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=1",
+        "01_caffeine_sleep.md::chunk=2"
+      ],
+      "ms": 20.28,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "bm25",
+      "id": "Q01",
+      "split": "dev",
+      "question": "На сколько минут кофеин сокращал общую продолжительность сна в метаанализе?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "03_protein_training.docx::chunk=2",
+        "04_sleep_observations.txt::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 0.26,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "bm25_lemma",
+      "id": "Q01",
+      "split": "dev",
+      "question": "На сколько минут кофеин сокращал общую продолжительность сна в метаанализе?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=1",
+        "03_protein_training.docx::chunk=0",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 0.68,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "hybrid",
+      "id": "Q01",
+      "split": "dev",
+      "question": "На сколько минут кофеин сокращал общую продолжительность сна в метаанализе?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=1",
+        "03_protein_training.docx::chunk=2"
+      ],
+      "ms": 20.56,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "hybrid_lemma",
+      "id": "Q01",
+      "split": "dev",
+      "question": "На сколько минут кофеин сокращал общую продолжительность сна в метаанализе?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "04_sleep_observations.txt::chunk=1",
+        "03_protein_training.docx::chunk=0"
+      ],
+      "ms": 20.24,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "dense",
+      "id": "Q02",
+      "split": "dev",
+      "question": "Какое среднее уменьшение длительности сна обнаружили при употреблении кофеина?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=2",
+        "04_sleep_observations.txt::chunk=1"
+      ],
+      "ms": 21.36,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "bm25",
+      "id": "Q02",
+      "split": "dev",
+      "question": "Какое среднее уменьшение длительности сна обнаружили при употреблении кофеина?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=0",
+        "03_protein_training.docx::chunk=5",
+        "04_sleep_observations.txt::chunk=2",
+        "01_caffeine_sleep.md::chunk=0",
+        "01_caffeine_sleep.md::chunk=2"
+      ],
+      "ms": 0.2,
+      "hit_at_1": 0,
+      "hit_at_3": 0,
+      "mrr_at_5": 0.0,
+      "coverage_at_5": 0.0
+    },
+    {
+      "group": "lexical",
+      "method": "bm25_lemma",
+      "id": "Q02",
+      "split": "dev",
+      "question": "Какое среднее уменьшение длительности сна обнаружили при употреблении кофеина?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=2",
+        "04_sleep_observations.txt::chunk=0",
+        "03_protein_training.docx::chunk=5",
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "ms": 0.7,
+      "hit_at_1": 0,
+      "hit_at_3": 0,
+      "mrr_at_5": 0.25,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "hybrid",
+      "id": "Q02",
+      "split": "dev",
+      "question": "Какое среднее уменьшение длительности сна обнаружили при употреблении кофеина?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=0",
+        "01_caffeine_sleep.md::chunk=1",
+        "04_sleep_observations.txt::chunk=2",
+        "01_caffeine_sleep.md::chunk=2"
+      ],
+      "ms": 18.97,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.3333333333333333,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "hybrid_lemma",
+      "id": "Q02",
+      "split": "dev",
+      "question": "Какое среднее уменьшение длительности сна обнаружили при употреблении кофеина?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=2",
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=1"
+      ],
+      "ms": 19.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "dense",
+      "id": "Q03",
+      "split": "dev",
+      "question": "Можно ли по наблюдательной связи длительности сна со смертностью заключить, что изменение сна снизит смертность?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=2"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=2",
+        "04_sleep_observations.txt::chunk=0",
+        "04_sleep_observations.txt::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "ms": 21.55,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "bm25",
+      "id": "Q03",
+      "split": "dev",
+      "question": "Можно ли по наблюдательной связи длительности сна со смертностью заключить, что изменение сна снизит смертность?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=2"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=2",
+        "04_sleep_observations.txt::chunk=0",
+        "04_sleep_observations.txt::chunk=1",
+        "01_caffeine_sleep.md::chunk=1",
+        "05_grade.md::chunk=1"
+      ],
+      "ms": 0.27,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "bm25_lemma",
+      "id": "Q03",
+      "split": "dev",
+      "question": "Можно ли по наблюдательной связи длительности сна со смертностью заключить, что изменение сна снизит смертность?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=2"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=2",
+        "04_sleep_observations.txt::chunk=0",
+        "04_sleep_observations.txt::chunk=1",
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "ms": 1.09,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "hybrid",
+      "id": "Q03",
+      "split": "dev",
+      "question": "Можно ли по наблюдательной связи длительности сна со смертностью заключить, что изменение сна снизит смертность?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=2"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=2",
+        "04_sleep_observations.txt::chunk=0",
+        "04_sleep_observations.txt::chunk=1",
+        "01_caffeine_sleep.md::chunk=1",
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "ms": 20.43,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "hybrid_lemma",
+      "id": "Q03",
+      "split": "dev",
+      "question": "Можно ли по наблюдательной связи длительности сна со смертностью заключить, что изменение сна снизит смертность?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=2"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=2",
+        "04_sleep_observations.txt::chunk=0",
+        "04_sleep_observations.txt::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "ms": 15.45,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "dense",
+      "id": "Q04",
+      "split": "dev",
+      "question": "Снизил ли витамин D частоту инвазивного рака и сердечно-сосудистых событий в VITAL?",
+      "gold": [
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=2",
+        "04_sleep_observations.txt::chunk=2",
+        "01_caffeine_sleep.md::chunk=2"
+      ],
+      "ms": 16.42,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "bm25",
+      "id": "Q04",
+      "split": "dev",
+      "question": "Снизил ли витамин D частоту инвазивного рака и сердечно-сосудистых событий в VITAL?",
+      "gold": [
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=2",
+        "01_caffeine_sleep.md::chunk=1",
+        "05_grade.md::chunk=0"
+      ],
+      "ms": 0.24,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "bm25_lemma",
+      "id": "Q04",
+      "split": "dev",
+      "question": "Снизил ли витамин D частоту инвазивного рака и сердечно-сосудистых событий в VITAL?",
+      "gold": [
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=2",
+        "01_caffeine_sleep.md::chunk=1",
+        "05_grade.md::chunk=0"
+      ],
+      "ms": 0.29,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "hybrid",
+      "id": "Q04",
+      "split": "dev",
+      "question": "Снизил ли витамин D частоту инвазивного рака и сердечно-сосудистых событий в VITAL?",
+      "gold": [
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=2",
+        "03_protein_training.docx::chunk=2",
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "ms": 16.04,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "hybrid_lemma",
+      "id": "Q04",
+      "split": "dev",
+      "question": "Снизил ли витамин D частоту инвазивного рака и сердечно-сосудистых событий в VITAL?",
+      "gold": [
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=2",
+        "03_protein_training.docx::chunk=2",
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "ms": 17.75,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "dense",
+      "id": "Q05",
+      "split": "dev",
+      "question": "Сколько исследований включал метаанализ белковых добавок при силовых тренировках?",
+      "gold": [
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "top_ids": [
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=2",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=4",
+        "03_protein_training.docx::chunk=5"
+      ],
+      "ms": 15.4,
+      "hit_at_1": 0,
+      "hit_at_3": 0,
+      "mrr_at_5": 0.25,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "bm25",
+      "id": "Q05",
+      "split": "dev",
+      "question": "Сколько исследований включал метаанализ белковых добавок при силовых тренировках?",
+      "gold": [
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "top_ids": [
+        "03_protein_training.docx::chunk=5",
+        "03_protein_training.docx::chunk=4",
+        "04_sleep_observations.txt::chunk=0",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=0"
+      ],
+      "ms": 0.16,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.5,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "bm25_lemma",
+      "id": "Q05",
+      "split": "dev",
+      "question": "Сколько исследований включал метаанализ белковых добавок при силовых тренировках?",
+      "gold": [
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "top_ids": [
+        "03_protein_training.docx::chunk=5",
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=2",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "ms": 0.35,
+      "hit_at_1": 0,
+      "hit_at_3": 0,
+      "mrr_at_5": 0.2,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "hybrid",
+      "id": "Q05",
+      "split": "dev",
+      "question": "Сколько исследований включал метаанализ белковых добавок при силовых тренировках?",
+      "gold": [
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "top_ids": [
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=5",
+        "03_protein_training.docx::chunk=4",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=2"
+      ],
+      "ms": 15.09,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.3333333333333333,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "hybrid_lemma",
+      "id": "Q05",
+      "split": "dev",
+      "question": "Сколько исследований включал метаанализ белковых добавок при силовых тренировках?",
+      "gold": [
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "top_ids": [
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=2",
+        "03_protein_training.docx::chunk=5",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "ms": 14.43,
+      "hit_at_1": 0,
+      "hit_at_3": 0,
+      "mrr_at_5": 0.2,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "dense",
+      "id": "Q06",
+      "split": "dev",
+      "question": "Достаточно ли метки «метаанализ», чтобы автоматически присвоить высокую уверенность по GRADE?",
+      "gold": [
+        "05_grade.md::chunk=1"
+      ],
+      "top_ids": [
+        "05_grade.md::chunk=0",
+        "05_grade.md::chunk=1",
+        "05_grade.md::chunk=2",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=0"
+      ],
+      "ms": 16.62,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.5,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "bm25",
+      "id": "Q06",
+      "split": "dev",
+      "question": "Достаточно ли метки «метаанализ», чтобы автоматически присвоить высокую уверенность по GRADE?",
+      "gold": [
+        "05_grade.md::chunk=1"
+      ],
+      "top_ids": [
+        "05_grade.md::chunk=2",
+        "05_grade.md::chunk=1",
+        "05_grade.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "03_protein_training.docx::chunk=0"
+      ],
+      "ms": 0.18,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.5,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "bm25_lemma",
+      "id": "Q06",
+      "split": "dev",
+      "question": "Достаточно ли метки «метаанализ», чтобы автоматически присвоить высокую уверенность по GRADE?",
+      "gold": [
+        "05_grade.md::chunk=1"
+      ],
+      "top_ids": [
+        "05_grade.md::chunk=2",
+        "05_grade.md::chunk=0",
+        "05_grade.md::chunk=1",
+        "03_protein_training.docx::chunk=3",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 0.59,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.3333333333333333,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "hybrid",
+      "id": "Q06",
+      "split": "dev",
+      "question": "Достаточно ли метки «метаанализ», чтобы автоматически присвоить высокую уверенность по GRADE?",
+      "gold": [
+        "05_grade.md::chunk=1"
+      ],
+      "top_ids": [
+        "05_grade.md::chunk=0",
+        "05_grade.md::chunk=2",
+        "05_grade.md::chunk=1",
+        "04_sleep_observations.txt::chunk=0",
+        "03_protein_training.docx::chunk=0"
+      ],
+      "ms": 14.4,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.3333333333333333,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "hybrid_lemma",
+      "id": "Q06",
+      "split": "dev",
+      "question": "Достаточно ли метки «метаанализ», чтобы автоматически присвоить высокую уверенность по GRADE?",
+      "gold": [
+        "05_grade.md::chunk=1"
+      ],
+      "top_ids": [
+        "05_grade.md::chunk=0",
+        "05_grade.md::chunk=2",
+        "05_grade.md::chunk=1",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=0"
+      ],
+      "ms": 14.13,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.3333333333333333,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "dense",
+      "id": "Q07",
+      "split": "dev",
+      "question": "Какой дизайн имело исследование VITAL (PMID 30415629)?",
+      "gold": [
+        "02_vitamin_d.md::chunk=0"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=2",
+        "05_grade.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 13.03,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "bm25",
+      "id": "Q07",
+      "split": "dev",
+      "question": "Какой дизайн имело исследование VITAL (PMID 30415629)?",
+      "gold": [
+        "02_vitamin_d.md::chunk=0"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=0",
+        "03_protein_training.docx::chunk=4",
+        "03_protein_training.docx::chunk=1",
+        "05_grade.md::chunk=0",
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "ms": 0.17,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "bm25_lemma",
+      "id": "Q07",
+      "split": "dev",
+      "question": "Какой дизайн имело исследование VITAL (PMID 30415629)?",
+      "gold": [
+        "02_vitamin_d.md::chunk=0"
+      ],
+      "top_ids": [
+        "03_protein_training.docx::chunk=4",
+        "01_caffeine_sleep.md::chunk=2",
+        "03_protein_training.docx::chunk=1",
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=0"
+      ],
+      "ms": 0.35,
+      "hit_at_1": 0,
+      "hit_at_3": 0,
+      "mrr_at_5": 0.2,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "hybrid",
+      "id": "Q07",
+      "split": "dev",
+      "question": "Какой дизайн имело исследование VITAL (PMID 30415629)?",
+      "gold": [
+        "02_vitamin_d.md::chunk=0"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=1",
+        "05_grade.md::chunk=0",
+        "03_protein_training.docx::chunk=4",
+        "02_vitamin_d.md::chunk=2"
+      ],
+      "ms": 12.76,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "hybrid_lemma",
+      "id": "Q07",
+      "split": "dev",
+      "question": "Какой дизайн имело исследование VITAL (PMID 30415629)?",
+      "gold": [
+        "02_vitamin_d.md::chunk=0"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=1",
+        "03_protein_training.docx::chunk=4",
+        "02_vitamin_d.md::chunk=2",
+        "03_protein_training.docx::chunk=1"
+      ],
+      "ms": 12.47,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "dense",
+      "id": "Q08",
+      "split": "dev",
+      "question": "Сколько работ объединили авторы метаанализа Gardiner и соавторов о кофеине?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=0",
+        "05_grade.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "ms": 14.17,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "bm25",
+      "id": "Q08",
+      "split": "dev",
+      "question": "Сколько работ объединили авторы метаанализа Gardiner и соавторов о кофеине?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=0",
+        "03_protein_training.docx::chunk=3",
+        "02_vitamin_d.md::chunk=0",
+        "03_protein_training.docx::chunk=0",
+        "05_grade.md::chunk=0"
+      ],
+      "ms": 0.2,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "bm25_lemma",
+      "id": "Q08",
+      "split": "dev",
+      "question": "Сколько работ объединили авторы метаанализа Gardiner и соавторов о кофеине?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=0",
+        "01_caffeine_sleep.md::chunk=1",
+        "04_sleep_observations.txt::chunk=0",
+        "03_protein_training.docx::chunk=0",
+        "05_grade.md::chunk=0"
+      ],
+      "ms": 0.71,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "hybrid",
+      "id": "Q08",
+      "split": "dev",
+      "question": "Сколько работ объединили авторы метаанализа Gardiner и соавторов о кофеине?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=0",
+        "05_grade.md::chunk=0",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=0",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 14.17,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "hybrid_lemma",
+      "id": "Q08",
+      "split": "dev",
+      "question": "Сколько работ объединили авторы метаанализа Gardiner и соавторов о кофеине?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "05_grade.md::chunk=0",
+        "03_protein_training.docx::chunk=0",
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "ms": 14.95,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "hybrid",
+      "id": "Q09",
+      "split": "test",
+      "question": "Почему средний эффект кофеина в исследовании не предсказывает мою индивидуальную реакцию?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=2"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=2",
+        "01_caffeine_sleep.md::chunk=1",
+        "02_vitamin_d.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "03_protein_training.docx::chunk=2"
+      ],
+      "ms": 14.51,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0
+    },
+    {
+      "group": "lexical",
+      "method": "hybrid",
+      "id": "Q10",
+      "split": "test",
+      "question": "Как различалась смертность при коротком и длительном сне в наблюдательном обзоре?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=1"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=2",
+        "01_caffeine_sleep.md::chunk=1",
+        "04_sleep_observations.txt::chunk=0",
+        "03_protein_training.docx::chunk=5",
+        "05_grade.md::chunk=0"
+      ],
+      "ms": 15.91,
+      "hit_at_1": 0,
+      "hit_at_3": 0,
+      "mrr_at_5": 0.0,
+      "coverage_at_5": 0.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@3",
+      "id": "Q01",
+      "split": "dev",
+      "question": "На сколько минут кофеин сокращал общую продолжительность сна в метаанализе?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "ms": 28.33,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@3",
+      "id": "Q01",
+      "split": "dev",
+      "question": "На сколько минут кофеин сокращал общую продолжительность сна в метаанализе?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 119.33,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@5",
+      "id": "Q01",
+      "split": "dev",
+      "question": "На сколько минут кофеин сокращал общую продолжительность сна в метаанализе?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=1",
+        "01_caffeine_sleep.md::chunk=2"
+      ],
+      "ms": 23.74,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@5",
+      "id": "Q01",
+      "split": "dev",
+      "question": "На сколько минут кофеин сокращал общую продолжительность сна в метаанализе?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=2",
+        "04_sleep_observations.txt::chunk=1"
+      ],
+      "ms": 208.75,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@8",
+      "id": "Q01",
+      "split": "dev",
+      "question": "На сколько минут кофеин сокращал общую продолжительность сна в метаанализе?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=1",
+        "01_caffeine_sleep.md::chunk=2"
+      ],
+      "ms": 30.45,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@8",
+      "id": "Q01",
+      "split": "dev",
+      "question": "На сколько минут кофеин сокращал общую продолжительность сна в метаанализе?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "03_protein_training.docx::chunk=1",
+        "01_caffeine_sleep.md::chunk=2"
+      ],
+      "ms": 273.36,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@12",
+      "id": "Q01",
+      "split": "dev",
+      "question": "На сколько минут кофеин сокращал общую продолжительность сна в метаанализе?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=1",
+        "01_caffeine_sleep.md::chunk=2"
+      ],
+      "ms": 27.55,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@12",
+      "id": "Q01",
+      "split": "dev",
+      "question": "На сколько минут кофеин сокращал общую продолжительность сна в метаанализе?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=2"
+      ],
+      "ms": 473.77,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@3",
+      "id": "Q01",
+      "split": "dev",
+      "question": "На сколько минут кофеин сокращал общую продолжительность сна в метаанализе?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 33.36,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@3",
+      "id": "Q01",
+      "split": "dev",
+      "question": "На сколько минут кофеин сокращал общую продолжительность сна в метаанализе?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 128.39,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@5",
+      "id": "Q01",
+      "split": "dev",
+      "question": "На сколько минут кофеин сокращал общую продолжительность сна в метаанализе?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "04_sleep_observations.txt::chunk=1",
+        "03_protein_training.docx::chunk=0"
+      ],
+      "ms": 26.59,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@5",
+      "id": "Q01",
+      "split": "dev",
+      "question": "На сколько минут кофеин сокращал общую продолжительность сна в метаанализе?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "04_sleep_observations.txt::chunk=1",
+        "03_protein_training.docx::chunk=0"
+      ],
+      "ms": 186.35,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@8",
+      "id": "Q01",
+      "split": "dev",
+      "question": "На сколько минут кофеин сокращал общую продолжительность сна в метаанализе?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "04_sleep_observations.txt::chunk=1",
+        "03_protein_training.docx::chunk=0"
+      ],
+      "ms": 27.85,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@8",
+      "id": "Q01",
+      "split": "dev",
+      "question": "На сколько минут кофеин сокращал общую продолжительность сна в метаанализе?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "03_protein_training.docx::chunk=2",
+        "01_caffeine_sleep.md::chunk=2"
+      ],
+      "ms": 298.69,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@12",
+      "id": "Q01",
+      "split": "dev",
+      "question": "На сколько минут кофеин сокращал общую продолжительность сна в метаанализе?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "04_sleep_observations.txt::chunk=1",
+        "03_protein_training.docx::chunk=0"
+      ],
+      "ms": 24.26,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@12",
+      "id": "Q01",
+      "split": "dev",
+      "question": "На сколько минут кофеин сокращал общую продолжительность сна в метаанализе?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=2"
+      ],
+      "ms": 431.25,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@3",
+      "id": "Q02",
+      "split": "dev",
+      "question": "Какое среднее уменьшение длительности сна обнаружили при употреблении кофеина?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 23.02,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@3",
+      "id": "Q02",
+      "split": "dev",
+      "question": "Какое среднее уменьшение длительности сна обнаружили при употреблении кофеина?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 81.96,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@5",
+      "id": "Q02",
+      "split": "dev",
+      "question": "Какое среднее уменьшение длительности сна обнаружили при употреблении кофеина?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=2",
+        "04_sleep_observations.txt::chunk=1"
+      ],
+      "ms": 19.01,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@5",
+      "id": "Q02",
+      "split": "dev",
+      "question": "Какое среднее уменьшение длительности сна обнаружили при употреблении кофеина?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "01_caffeine_sleep.md::chunk=2",
+        "04_sleep_observations.txt::chunk=1",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 162.69,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@8",
+      "id": "Q02",
+      "split": "dev",
+      "question": "Какое среднее уменьшение длительности сна обнаружили при употреблении кофеина?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=2",
+        "04_sleep_observations.txt::chunk=1"
+      ],
+      "ms": 19.14,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@8",
+      "id": "Q02",
+      "split": "dev",
+      "question": "Какое среднее уменьшение длительности сна обнаружили при употреблении кофеина?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "03_protein_training.docx::chunk=2",
+        "01_caffeine_sleep.md::chunk=2",
+        "04_sleep_observations.txt::chunk=1"
+      ],
+      "ms": 269.4,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@12",
+      "id": "Q02",
+      "split": "dev",
+      "question": "Какое среднее уменьшение длительности сна обнаружили при употреблении кофеина?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=2",
+        "04_sleep_observations.txt::chunk=1"
+      ],
+      "ms": 19.43,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@12",
+      "id": "Q02",
+      "split": "dev",
+      "question": "Какое среднее уменьшение длительности сна обнаружили при употреблении кофеина?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=2",
+        "01_caffeine_sleep.md::chunk=2"
+      ],
+      "ms": 391.84,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@3",
+      "id": "Q02",
+      "split": "dev",
+      "question": "Какое среднее уменьшение длительности сна обнаружили при употреблении кофеина?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=2",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 16.27,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@3",
+      "id": "Q02",
+      "split": "dev",
+      "question": "Какое среднее уменьшение длительности сна обнаружили при употреблении кофеина?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=2",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 99.99,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@5",
+      "id": "Q02",
+      "split": "dev",
+      "question": "Какое среднее уменьшение длительности сна обнаружили при употреблении кофеина?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=2",
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=1"
+      ],
+      "ms": 13.93,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@5",
+      "id": "Q02",
+      "split": "dev",
+      "question": "Какое среднее уменьшение длительности сна обнаружили при употреблении кофеина?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "01_caffeine_sleep.md::chunk=2",
+        "04_sleep_observations.txt::chunk=1",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 91.69,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@8",
+      "id": "Q02",
+      "split": "dev",
+      "question": "Какое среднее уменьшение длительности сна обнаружили при употреблении кофеина?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=2",
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=1"
+      ],
+      "ms": 13.69,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@8",
+      "id": "Q02",
+      "split": "dev",
+      "question": "Какое среднее уменьшение длительности сна обнаружили при употреблении кофеина?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "03_protein_training.docx::chunk=2",
+        "01_caffeine_sleep.md::chunk=2",
+        "04_sleep_observations.txt::chunk=1"
+      ],
+      "ms": 190.45,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@12",
+      "id": "Q02",
+      "split": "dev",
+      "question": "Какое среднее уменьшение длительности сна обнаружили при употреблении кофеина?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=2",
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=1"
+      ],
+      "ms": 15.25,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@12",
+      "id": "Q02",
+      "split": "dev",
+      "question": "Какое среднее уменьшение длительности сна обнаружили при употреблении кофеина?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=2",
+        "01_caffeine_sleep.md::chunk=2"
+      ],
+      "ms": 291.51,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@3",
+      "id": "Q03",
+      "split": "dev",
+      "question": "Можно ли по наблюдательной связи длительности сна со смертностью заключить, что изменение сна снизит смертность?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=2"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=2",
+        "04_sleep_observations.txt::chunk=0",
+        "04_sleep_observations.txt::chunk=1"
+      ],
+      "ms": 23.09,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@3",
+      "id": "Q03",
+      "split": "dev",
+      "question": "Можно ли по наблюдательной связи длительности сна со смертностью заключить, что изменение сна снизит смертность?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=2"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=2",
+        "04_sleep_observations.txt::chunk=1",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 111.98,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@5",
+      "id": "Q03",
+      "split": "dev",
+      "question": "Можно ли по наблюдательной связи длительности сна со смертностью заключить, что изменение сна снизит смертность?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=2"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=2",
+        "04_sleep_observations.txt::chunk=0",
+        "04_sleep_observations.txt::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "ms": 23.1,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@5",
+      "id": "Q03",
+      "split": "dev",
+      "question": "Можно ли по наблюдательной связи длительности сна со смертностью заключить, что изменение сна снизит смертность?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=2"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=2",
+        "04_sleep_observations.txt::chunk=1",
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "ms": 198.57,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@8",
+      "id": "Q03",
+      "split": "dev",
+      "question": "Можно ли по наблюдательной связи длительности сна со смертностью заключить, что изменение сна снизит смертность?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=2"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=2",
+        "04_sleep_observations.txt::chunk=0",
+        "04_sleep_observations.txt::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "ms": 22.16,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@8",
+      "id": "Q03",
+      "split": "dev",
+      "question": "Можно ли по наблюдательной связи длительности сна со смертностью заключить, что изменение сна снизит смертность?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=2"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=2",
+        "04_sleep_observations.txt::chunk=1",
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=1",
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "ms": 231.62,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@12",
+      "id": "Q03",
+      "split": "dev",
+      "question": "Можно ли по наблюдательной связи длительности сна со смертностью заключить, что изменение сна снизит смертность?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=2"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=2",
+        "04_sleep_observations.txt::chunk=0",
+        "04_sleep_observations.txt::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "ms": 21.78,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@12",
+      "id": "Q03",
+      "split": "dev",
+      "question": "Можно ли по наблюдательной связи длительности сна со смертностью заключить, что изменение сна снизит смертность?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=2"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=2",
+        "04_sleep_observations.txt::chunk=1",
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=1",
+        "03_protein_training.docx::chunk=2"
+      ],
+      "ms": 374.86,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@3",
+      "id": "Q03",
+      "split": "dev",
+      "question": "Можно ли по наблюдательной связи длительности сна со смертностью заключить, что изменение сна снизит смертность?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=2"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=2",
+        "04_sleep_observations.txt::chunk=0",
+        "04_sleep_observations.txt::chunk=1"
+      ],
+      "ms": 25.73,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@3",
+      "id": "Q03",
+      "split": "dev",
+      "question": "Можно ли по наблюдательной связи длительности сна со смертностью заключить, что изменение сна снизит смертность?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=2"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=2",
+        "04_sleep_observations.txt::chunk=1",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 149.4,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@5",
+      "id": "Q03",
+      "split": "dev",
+      "question": "Можно ли по наблюдательной связи длительности сна со смертностью заключить, что изменение сна снизит смертность?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=2"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=2",
+        "04_sleep_observations.txt::chunk=0",
+        "04_sleep_observations.txt::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "ms": 24.09,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@5",
+      "id": "Q03",
+      "split": "dev",
+      "question": "Можно ли по наблюдательной связи длительности сна со смертностью заключить, что изменение сна снизит смертность?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=2"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=2",
+        "04_sleep_observations.txt::chunk=1",
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "ms": 206.11,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@8",
+      "id": "Q03",
+      "split": "dev",
+      "question": "Можно ли по наблюдательной связи длительности сна со смертностью заключить, что изменение сна снизит смертность?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=2"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=2",
+        "04_sleep_observations.txt::chunk=0",
+        "04_sleep_observations.txt::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "ms": 24.08,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@8",
+      "id": "Q03",
+      "split": "dev",
+      "question": "Можно ли по наблюдательной связи длительности сна со смертностью заключить, что изменение сна снизит смертность?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=2"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=2",
+        "04_sleep_observations.txt::chunk=1",
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=1",
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "ms": 258.18,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@12",
+      "id": "Q03",
+      "split": "dev",
+      "question": "Можно ли по наблюдательной связи длительности сна со смертностью заключить, что изменение сна снизит смертность?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=2"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=2",
+        "04_sleep_observations.txt::chunk=0",
+        "04_sleep_observations.txt::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "ms": 23.13,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@12",
+      "id": "Q03",
+      "split": "dev",
+      "question": "Можно ли по наблюдательной связи длительности сна со смертностью заключить, что изменение сна снизит смертность?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=2"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=2",
+        "04_sleep_observations.txt::chunk=1",
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=1",
+        "03_protein_training.docx::chunk=2"
+      ],
+      "ms": 357.92,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@3",
+      "id": "Q04",
+      "split": "dev",
+      "question": "Снизил ли витамин D частоту инвазивного рака и сердечно-сосудистых событий в VITAL?",
+      "gold": [
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=2"
+      ],
+      "ms": 24.96,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@3",
+      "id": "Q04",
+      "split": "dev",
+      "question": "Снизил ли витамин D частоту инвазивного рака и сердечно-сосудистых событий в VITAL?",
+      "gold": [
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=2"
+      ],
+      "ms": 131.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@5",
+      "id": "Q04",
+      "split": "dev",
+      "question": "Снизил ли витамин D частоту инвазивного рака и сердечно-сосудистых событий в VITAL?",
+      "gold": [
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=2",
+        "04_sleep_observations.txt::chunk=2",
+        "01_caffeine_sleep.md::chunk=2"
+      ],
+      "ms": 19.79,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@5",
+      "id": "Q04",
+      "split": "dev",
+      "question": "Снизил ли витамин D частоту инвазивного рака и сердечно-сосудистых событий в VITAL?",
+      "gold": [
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=2",
+        "04_sleep_observations.txt::chunk=2",
+        "01_caffeine_sleep.md::chunk=2"
+      ],
+      "ms": 168.67,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@8",
+      "id": "Q04",
+      "split": "dev",
+      "question": "Снизил ли витамин D частоту инвазивного рака и сердечно-сосудистых событий в VITAL?",
+      "gold": [
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=2",
+        "04_sleep_observations.txt::chunk=2",
+        "01_caffeine_sleep.md::chunk=2"
+      ],
+      "ms": 28.27,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@8",
+      "id": "Q04",
+      "split": "dev",
+      "question": "Снизил ли витамин D частоту инвазивного рака и сердечно-сосудистых событий в VITAL?",
+      "gold": [
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=2",
+        "03_protein_training.docx::chunk=2",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 310.77,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@12",
+      "id": "Q04",
+      "split": "dev",
+      "question": "Снизил ли витамин D частоту инвазивного рака и сердечно-сосудистых событий в VITAL?",
+      "gold": [
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=2",
+        "04_sleep_observations.txt::chunk=2",
+        "01_caffeine_sleep.md::chunk=2"
+      ],
+      "ms": 22.19,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@12",
+      "id": "Q04",
+      "split": "dev",
+      "question": "Снизил ли витамин D частоту инвазивного рака и сердечно-сосудистых событий в VITAL?",
+      "gold": [
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=2",
+        "03_protein_training.docx::chunk=1",
+        "04_sleep_observations.txt::chunk=1"
+      ],
+      "ms": 355.1,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@3",
+      "id": "Q04",
+      "split": "dev",
+      "question": "Снизил ли витамин D частоту инвазивного рака и сердечно-сосудистых событий в VITAL?",
+      "gold": [
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=2"
+      ],
+      "ms": 34.4,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@3",
+      "id": "Q04",
+      "split": "dev",
+      "question": "Снизил ли витамин D частоту инвазивного рака и сердечно-сосудистых событий в VITAL?",
+      "gold": [
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=2"
+      ],
+      "ms": 140.86,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@5",
+      "id": "Q04",
+      "split": "dev",
+      "question": "Снизил ли витамин D частоту инвазивного рака и сердечно-сосудистых событий в VITAL?",
+      "gold": [
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=2",
+        "03_protein_training.docx::chunk=2",
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "ms": 23.34,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@5",
+      "id": "Q04",
+      "split": "dev",
+      "question": "Снизил ли витамин D частоту инвазивного рака и сердечно-сосудистых событий в VITAL?",
+      "gold": [
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=2",
+        "03_protein_training.docx::chunk=2",
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "ms": 191.8,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@8",
+      "id": "Q04",
+      "split": "dev",
+      "question": "Снизил ли витамин D частоту инвазивного рака и сердечно-сосудистых событий в VITAL?",
+      "gold": [
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=2",
+        "03_protein_training.docx::chunk=2",
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "ms": 25.15,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@8",
+      "id": "Q04",
+      "split": "dev",
+      "question": "Снизил ли витамин D частоту инвазивного рака и сердечно-сосудистых событий в VITAL?",
+      "gold": [
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=2",
+        "03_protein_training.docx::chunk=2",
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "ms": 195.61,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@12",
+      "id": "Q04",
+      "split": "dev",
+      "question": "Снизил ли витамин D частоту инвазивного рака и сердечно-сосудистых событий в VITAL?",
+      "gold": [
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=2",
+        "03_protein_training.docx::chunk=2",
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "ms": 21.03,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@12",
+      "id": "Q04",
+      "split": "dev",
+      "question": "Снизил ли витамин D частоту инвазивного рака и сердечно-сосудистых событий в VITAL?",
+      "gold": [
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=2",
+        "04_sleep_observations.txt::chunk=1",
+        "03_protein_training.docx::chunk=2"
+      ],
+      "ms": 304.38,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@3",
+      "id": "Q05",
+      "split": "dev",
+      "question": "Сколько исследований включал метаанализ белковых добавок при силовых тренировках?",
+      "gold": [
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "top_ids": [
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=2",
+        "03_protein_training.docx::chunk=3"
+      ],
+      "ms": 20.47,
+      "hit_at_1": 0,
+      "hit_at_3": 0,
+      "mrr_at_5": 0.0,
+      "coverage_at_5": 0.0,
+      "candidate_coverage": 0.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@3",
+      "id": "Q05",
+      "split": "dev",
+      "question": "Сколько исследований включал метаанализ белковых добавок при силовых тренировках?",
+      "gold": [
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "top_ids": [
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=2",
+        "03_protein_training.docx::chunk=3"
+      ],
+      "ms": 104.84,
+      "hit_at_1": 0,
+      "hit_at_3": 0,
+      "mrr_at_5": 0.0,
+      "coverage_at_5": 0.0,
+      "candidate_coverage": 0.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@5",
+      "id": "Q05",
+      "split": "dev",
+      "question": "Сколько исследований включал метаанализ белковых добавок при силовых тренировках?",
+      "gold": [
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "top_ids": [
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=2",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=4",
+        "03_protein_training.docx::chunk=5"
+      ],
+      "ms": 19.51,
+      "hit_at_1": 0,
+      "hit_at_3": 0,
+      "mrr_at_5": 0.25,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@5",
+      "id": "Q05",
+      "split": "dev",
+      "question": "Сколько исследований включал метаанализ белковых добавок при силовых тренировках?",
+      "gold": [
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "top_ids": [
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=4",
+        "03_protein_training.docx::chunk=2",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=5"
+      ],
+      "ms": 151.99,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.5,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@8",
+      "id": "Q05",
+      "split": "dev",
+      "question": "Сколько исследований включал метаанализ белковых добавок при силовых тренировках?",
+      "gold": [
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "top_ids": [
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=2",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=4",
+        "03_protein_training.docx::chunk=5"
+      ],
+      "ms": 19.49,
+      "hit_at_1": 0,
+      "hit_at_3": 0,
+      "mrr_at_5": 0.25,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@8",
+      "id": "Q05",
+      "split": "dev",
+      "question": "Сколько исследований включал метаанализ белковых добавок при силовых тренировках?",
+      "gold": [
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "top_ids": [
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=4",
+        "03_protein_training.docx::chunk=2",
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=3"
+      ],
+      "ms": 136.37,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.5,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@12",
+      "id": "Q05",
+      "split": "dev",
+      "question": "Сколько исследований включал метаанализ белковых добавок при силовых тренировках?",
+      "gold": [
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "top_ids": [
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=2",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=4",
+        "03_protein_training.docx::chunk=5"
+      ],
+      "ms": 14.84,
+      "hit_at_1": 0,
+      "hit_at_3": 0,
+      "mrr_at_5": 0.25,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@12",
+      "id": "Q05",
+      "split": "dev",
+      "question": "Сколько исследований включал метаанализ белковых добавок при силовых тренировках?",
+      "gold": [
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "top_ids": [
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=4",
+        "03_protein_training.docx::chunk=2",
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=3"
+      ],
+      "ms": 223.03,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.5,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@3",
+      "id": "Q05",
+      "split": "dev",
+      "question": "Сколько исследований включал метаанализ белковых добавок при силовых тренировках?",
+      "gold": [
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "top_ids": [
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=2",
+        "03_protein_training.docx::chunk=5"
+      ],
+      "ms": 16.46,
+      "hit_at_1": 0,
+      "hit_at_3": 0,
+      "mrr_at_5": 0.0,
+      "coverage_at_5": 0.0,
+      "candidate_coverage": 0.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@3",
+      "id": "Q05",
+      "split": "dev",
+      "question": "Сколько исследований включал метаанализ белковых добавок при силовых тренировках?",
+      "gold": [
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "top_ids": [
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=2",
+        "03_protein_training.docx::chunk=5"
+      ],
+      "ms": 65.37,
+      "hit_at_1": 0,
+      "hit_at_3": 0,
+      "mrr_at_5": 0.0,
+      "coverage_at_5": 0.0,
+      "candidate_coverage": 0.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@5",
+      "id": "Q05",
+      "split": "dev",
+      "question": "Сколько исследований включал метаанализ белковых добавок при силовых тренировках?",
+      "gold": [
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "top_ids": [
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=2",
+        "03_protein_training.docx::chunk=5",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "ms": 15.41,
+      "hit_at_1": 0,
+      "hit_at_3": 0,
+      "mrr_at_5": 0.2,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@5",
+      "id": "Q05",
+      "split": "dev",
+      "question": "Сколько исследований включал метаанализ белковых добавок при силовых тренировках?",
+      "gold": [
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "top_ids": [
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=4",
+        "03_protein_training.docx::chunk=2",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=5"
+      ],
+      "ms": 106.98,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.5,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@8",
+      "id": "Q05",
+      "split": "dev",
+      "question": "Сколько исследований включал метаанализ белковых добавок при силовых тренировках?",
+      "gold": [
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "top_ids": [
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=2",
+        "03_protein_training.docx::chunk=5",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "ms": 19.51,
+      "hit_at_1": 0,
+      "hit_at_3": 0,
+      "mrr_at_5": 0.2,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@8",
+      "id": "Q05",
+      "split": "dev",
+      "question": "Сколько исследований включал метаанализ белковых добавок при силовых тренировках?",
+      "gold": [
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "top_ids": [
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=4",
+        "03_protein_training.docx::chunk=2",
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=3"
+      ],
+      "ms": 168.83,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.5,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@12",
+      "id": "Q05",
+      "split": "dev",
+      "question": "Сколько исследований включал метаанализ белковых добавок при силовых тренировках?",
+      "gold": [
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "top_ids": [
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=2",
+        "03_protein_training.docx::chunk=5",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "ms": 15.41,
+      "hit_at_1": 0,
+      "hit_at_3": 0,
+      "mrr_at_5": 0.2,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@12",
+      "id": "Q05",
+      "split": "dev",
+      "question": "Сколько исследований включал метаанализ белковых добавок при силовых тренировках?",
+      "gold": [
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "top_ids": [
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=4",
+        "03_protein_training.docx::chunk=2",
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=3"
+      ],
+      "ms": 251.93,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.5,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@3",
+      "id": "Q06",
+      "split": "dev",
+      "question": "Достаточно ли метки «метаанализ», чтобы автоматически присвоить высокую уверенность по GRADE?",
+      "gold": [
+        "05_grade.md::chunk=1"
+      ],
+      "top_ids": [
+        "05_grade.md::chunk=0",
+        "05_grade.md::chunk=1",
+        "05_grade.md::chunk=2"
+      ],
+      "ms": 36.18,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.5,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@3",
+      "id": "Q06",
+      "split": "dev",
+      "question": "Достаточно ли метки «метаанализ», чтобы автоматически присвоить высокую уверенность по GRADE?",
+      "gold": [
+        "05_grade.md::chunk=1"
+      ],
+      "top_ids": [
+        "05_grade.md::chunk=0",
+        "05_grade.md::chunk=2",
+        "05_grade.md::chunk=1"
+      ],
+      "ms": 104.27,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.3333333333333333,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@5",
+      "id": "Q06",
+      "split": "dev",
+      "question": "Достаточно ли метки «метаанализ», чтобы автоматически присвоить высокую уверенность по GRADE?",
+      "gold": [
+        "05_grade.md::chunk=1"
+      ],
+      "top_ids": [
+        "05_grade.md::chunk=0",
+        "05_grade.md::chunk=1",
+        "05_grade.md::chunk=2",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=0"
+      ],
+      "ms": 22.21,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.5,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@5",
+      "id": "Q06",
+      "split": "dev",
+      "question": "Достаточно ли метки «метаанализ», чтобы автоматически присвоить высокую уверенность по GRADE?",
+      "gold": [
+        "05_grade.md::chunk=1"
+      ],
+      "top_ids": [
+        "05_grade.md::chunk=0",
+        "05_grade.md::chunk=2",
+        "05_grade.md::chunk=1",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=0"
+      ],
+      "ms": 155.77,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.3333333333333333,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@8",
+      "id": "Q06",
+      "split": "dev",
+      "question": "Достаточно ли метки «метаанализ», чтобы автоматически присвоить высокую уверенность по GRADE?",
+      "gold": [
+        "05_grade.md::chunk=1"
+      ],
+      "top_ids": [
+        "05_grade.md::chunk=0",
+        "05_grade.md::chunk=1",
+        "05_grade.md::chunk=2",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=0"
+      ],
+      "ms": 26.0,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.5,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@8",
+      "id": "Q06",
+      "split": "dev",
+      "question": "Достаточно ли метки «метаанализ», чтобы автоматически присвоить высокую уверенность по GRADE?",
+      "gold": [
+        "05_grade.md::chunk=1"
+      ],
+      "top_ids": [
+        "05_grade.md::chunk=0",
+        "05_grade.md::chunk=2",
+        "05_grade.md::chunk=1",
+        "03_protein_training.docx::chunk=3",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 318.77,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.3333333333333333,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@12",
+      "id": "Q06",
+      "split": "dev",
+      "question": "Достаточно ли метки «метаанализ», чтобы автоматически присвоить высокую уверенность по GRADE?",
+      "gold": [
+        "05_grade.md::chunk=1"
+      ],
+      "top_ids": [
+        "05_grade.md::chunk=0",
+        "05_grade.md::chunk=1",
+        "05_grade.md::chunk=2",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=0"
+      ],
+      "ms": 22.41,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.5,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@12",
+      "id": "Q06",
+      "split": "dev",
+      "question": "Достаточно ли метки «метаанализ», чтобы автоматически присвоить высокую уверенность по GRADE?",
+      "gold": [
+        "05_grade.md::chunk=1"
+      ],
+      "top_ids": [
+        "05_grade.md::chunk=0",
+        "05_grade.md::chunk=2",
+        "05_grade.md::chunk=1",
+        "03_protein_training.docx::chunk=3",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 285.48,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.3333333333333333,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@3",
+      "id": "Q06",
+      "split": "dev",
+      "question": "Достаточно ли метки «метаанализ», чтобы автоматически присвоить высокую уверенность по GRADE?",
+      "gold": [
+        "05_grade.md::chunk=1"
+      ],
+      "top_ids": [
+        "05_grade.md::chunk=0",
+        "05_grade.md::chunk=2",
+        "05_grade.md::chunk=1"
+      ],
+      "ms": 18.69,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.3333333333333333,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@3",
+      "id": "Q06",
+      "split": "dev",
+      "question": "Достаточно ли метки «метаанализ», чтобы автоматически присвоить высокую уверенность по GRADE?",
+      "gold": [
+        "05_grade.md::chunk=1"
+      ],
+      "top_ids": [
+        "05_grade.md::chunk=0",
+        "05_grade.md::chunk=2",
+        "05_grade.md::chunk=1"
+      ],
+      "ms": 90.88,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.3333333333333333,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@5",
+      "id": "Q06",
+      "split": "dev",
+      "question": "Достаточно ли метки «метаанализ», чтобы автоматически присвоить высокую уверенность по GRADE?",
+      "gold": [
+        "05_grade.md::chunk=1"
+      ],
+      "top_ids": [
+        "05_grade.md::chunk=0",
+        "05_grade.md::chunk=2",
+        "05_grade.md::chunk=1",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=0"
+      ],
+      "ms": 17.34,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.3333333333333333,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@5",
+      "id": "Q06",
+      "split": "dev",
+      "question": "Достаточно ли метки «метаанализ», чтобы автоматически присвоить высокую уверенность по GRADE?",
+      "gold": [
+        "05_grade.md::chunk=1"
+      ],
+      "top_ids": [
+        "05_grade.md::chunk=0",
+        "05_grade.md::chunk=2",
+        "05_grade.md::chunk=1",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=0"
+      ],
+      "ms": 125.44,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.3333333333333333,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@8",
+      "id": "Q06",
+      "split": "dev",
+      "question": "Достаточно ли метки «метаанализ», чтобы автоматически присвоить высокую уверенность по GRADE?",
+      "gold": [
+        "05_grade.md::chunk=1"
+      ],
+      "top_ids": [
+        "05_grade.md::chunk=0",
+        "05_grade.md::chunk=2",
+        "05_grade.md::chunk=1",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=0"
+      ],
+      "ms": 16.9,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.3333333333333333,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@8",
+      "id": "Q06",
+      "split": "dev",
+      "question": "Достаточно ли метки «метаанализ», чтобы автоматически присвоить высокую уверенность по GRADE?",
+      "gold": [
+        "05_grade.md::chunk=1"
+      ],
+      "top_ids": [
+        "05_grade.md::chunk=0",
+        "05_grade.md::chunk=2",
+        "05_grade.md::chunk=1",
+        "03_protein_training.docx::chunk=3",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 200.79,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.3333333333333333,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@12",
+      "id": "Q06",
+      "split": "dev",
+      "question": "Достаточно ли метки «метаанализ», чтобы автоматически присвоить высокую уверенность по GRADE?",
+      "gold": [
+        "05_grade.md::chunk=1"
+      ],
+      "top_ids": [
+        "05_grade.md::chunk=0",
+        "05_grade.md::chunk=2",
+        "05_grade.md::chunk=1",
+        "03_protein_training.docx::chunk=3",
+        "03_protein_training.docx::chunk=0"
+      ],
+      "ms": 23.53,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.3333333333333333,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@12",
+      "id": "Q06",
+      "split": "dev",
+      "question": "Достаточно ли метки «метаанализ», чтобы автоматически присвоить высокую уверенность по GRADE?",
+      "gold": [
+        "05_grade.md::chunk=1"
+      ],
+      "top_ids": [
+        "05_grade.md::chunk=0",
+        "05_grade.md::chunk=2",
+        "05_grade.md::chunk=1",
+        "03_protein_training.docx::chunk=3",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 296.62,
+      "hit_at_1": 0,
+      "hit_at_3": 1,
+      "mrr_at_5": 0.3333333333333333,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@3",
+      "id": "Q07",
+      "split": "dev",
+      "question": "Какой дизайн имело исследование VITAL (PMID 30415629)?",
+      "gold": [
+        "02_vitamin_d.md::chunk=0"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=2"
+      ],
+      "ms": 16.94,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@3",
+      "id": "Q07",
+      "split": "dev",
+      "question": "Какой дизайн имело исследование VITAL (PMID 30415629)?",
+      "gold": [
+        "02_vitamin_d.md::chunk=0"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=2"
+      ],
+      "ms": 99.33,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@5",
+      "id": "Q07",
+      "split": "dev",
+      "question": "Какой дизайн имело исследование VITAL (PMID 30415629)?",
+      "gold": [
+        "02_vitamin_d.md::chunk=0"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=2",
+        "05_grade.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 15.94,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@5",
+      "id": "Q07",
+      "split": "dev",
+      "question": "Какой дизайн имело исследование VITAL (PMID 30415629)?",
+      "gold": [
+        "02_vitamin_d.md::chunk=0"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=2",
+        "04_sleep_observations.txt::chunk=0",
+        "05_grade.md::chunk=0"
+      ],
+      "ms": 151.54,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@8",
+      "id": "Q07",
+      "split": "dev",
+      "question": "Какой дизайн имело исследование VITAL (PMID 30415629)?",
+      "gold": [
+        "02_vitamin_d.md::chunk=0"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=2",
+        "05_grade.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 16.36,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@8",
+      "id": "Q07",
+      "split": "dev",
+      "question": "Какой дизайн имело исследование VITAL (PMID 30415629)?",
+      "gold": [
+        "02_vitamin_d.md::chunk=0"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=2",
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "ms": 169.61,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@12",
+      "id": "Q07",
+      "split": "dev",
+      "question": "Какой дизайн имело исследование VITAL (PMID 30415629)?",
+      "gold": [
+        "02_vitamin_d.md::chunk=0"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=2",
+        "05_grade.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 15.4,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@12",
+      "id": "Q07",
+      "split": "dev",
+      "question": "Какой дизайн имело исследование VITAL (PMID 30415629)?",
+      "gold": [
+        "02_vitamin_d.md::chunk=0"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=1",
+        "03_protein_training.docx::chunk=0",
+        "02_vitamin_d.md::chunk=2",
+        "03_protein_training.docx::chunk=1"
+      ],
+      "ms": 268.35,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@3",
+      "id": "Q07",
+      "split": "dev",
+      "question": "Какой дизайн имело исследование VITAL (PMID 30415629)?",
+      "gold": [
+        "02_vitamin_d.md::chunk=0"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "ms": 17.19,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@3",
+      "id": "Q07",
+      "split": "dev",
+      "question": "Какой дизайн имело исследование VITAL (PMID 30415629)?",
+      "gold": [
+        "02_vitamin_d.md::chunk=0"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "ms": 85.08,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@5",
+      "id": "Q07",
+      "split": "dev",
+      "question": "Какой дизайн имело исследование VITAL (PMID 30415629)?",
+      "gold": [
+        "02_vitamin_d.md::chunk=0"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=1",
+        "03_protein_training.docx::chunk=4",
+        "02_vitamin_d.md::chunk=2",
+        "03_protein_training.docx::chunk=1"
+      ],
+      "ms": 15.77,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@5",
+      "id": "Q07",
+      "split": "dev",
+      "question": "Какой дизайн имело исследование VITAL (PMID 30415629)?",
+      "gold": [
+        "02_vitamin_d.md::chunk=0"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=2",
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "ms": 113.61,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@8",
+      "id": "Q07",
+      "split": "dev",
+      "question": "Какой дизайн имело исследование VITAL (PMID 30415629)?",
+      "gold": [
+        "02_vitamin_d.md::chunk=0"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=1",
+        "03_protein_training.docx::chunk=4",
+        "02_vitamin_d.md::chunk=2",
+        "03_protein_training.docx::chunk=1"
+      ],
+      "ms": 15.67,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@8",
+      "id": "Q07",
+      "split": "dev",
+      "question": "Какой дизайн имело исследование VITAL (PMID 30415629)?",
+      "gold": [
+        "02_vitamin_d.md::chunk=0"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=1",
+        "02_vitamin_d.md::chunk=2",
+        "03_protein_training.docx::chunk=1",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "ms": 166.29,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@12",
+      "id": "Q07",
+      "split": "dev",
+      "question": "Какой дизайн имело исследование VITAL (PMID 30415629)?",
+      "gold": [
+        "02_vitamin_d.md::chunk=0"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=1",
+        "03_protein_training.docx::chunk=4",
+        "02_vitamin_d.md::chunk=2",
+        "03_protein_training.docx::chunk=1"
+      ],
+      "ms": 17.51,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@12",
+      "id": "Q07",
+      "split": "dev",
+      "question": "Какой дизайн имело исследование VITAL (PMID 30415629)?",
+      "gold": [
+        "02_vitamin_d.md::chunk=0"
+      ],
+      "top_ids": [
+        "02_vitamin_d.md::chunk=0",
+        "02_vitamin_d.md::chunk=1",
+        "03_protein_training.docx::chunk=0",
+        "02_vitamin_d.md::chunk=2",
+        "03_protein_training.docx::chunk=1"
+      ],
+      "ms": 232.14,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@3",
+      "id": "Q08",
+      "split": "dev",
+      "question": "Сколько работ объединили авторы метаанализа Gardiner и соавторов о кофеине?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=0",
+        "05_grade.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 18.57,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@3",
+      "id": "Q08",
+      "split": "dev",
+      "question": "Сколько работ объединили авторы метаанализа Gardiner и соавторов о кофеине?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=0",
+        "05_grade.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 82.32,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@5",
+      "id": "Q08",
+      "split": "dev",
+      "question": "Сколько работ объединили авторы метаанализа Gardiner и соавторов о кофеине?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=0",
+        "05_grade.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "ms": 17.33,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@5",
+      "id": "Q08",
+      "split": "dev",
+      "question": "Сколько работ объединили авторы метаанализа Gardiner и соавторов о кофеине?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=0",
+        "05_grade.md::chunk=0",
+        "03_protein_training.docx::chunk=4",
+        "03_protein_training.docx::chunk=0",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 119.34,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@8",
+      "id": "Q08",
+      "split": "dev",
+      "question": "Сколько работ объединили авторы метаанализа Gardiner и соавторов о кофеине?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=0",
+        "05_grade.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "ms": 31.53,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@8",
+      "id": "Q08",
+      "split": "dev",
+      "question": "Сколько работ объединили авторы метаанализа Gardiner и соавторов о кофеине?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=0",
+        "01_caffeine_sleep.md::chunk=1",
+        "05_grade.md::chunk=0",
+        "03_protein_training.docx::chunk=4",
+        "03_protein_training.docx::chunk=0"
+      ],
+      "ms": 180.32,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense@12",
+      "id": "Q08",
+      "split": "dev",
+      "question": "Сколько работ объединили авторы метаанализа Gardiner и соавторов о кофеине?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=0",
+        "05_grade.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "ms": 19.68,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "dense+rerank@12",
+      "id": "Q08",
+      "split": "dev",
+      "question": "Сколько работ объединили авторы метаанализа Gardiner и соавторов о кофеине?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=0",
+        "01_caffeine_sleep.md::chunk=1",
+        "03_protein_training.docx::chunk=1",
+        "05_grade.md::chunk=0",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "ms": 354.45,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@3",
+      "id": "Q08",
+      "split": "dev",
+      "question": "Сколько работ объединили авторы метаанализа Gardiner и соавторов о кофеине?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "05_grade.md::chunk=0"
+      ],
+      "ms": 24.96,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@3",
+      "id": "Q08",
+      "split": "dev",
+      "question": "Сколько работ объединили авторы метаанализа Gardiner и соавторов о кофеине?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=0",
+        "05_grade.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 107.92,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@5",
+      "id": "Q08",
+      "split": "dev",
+      "question": "Сколько работ объединили авторы метаанализа Gardiner и соавторов о кофеине?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "05_grade.md::chunk=0",
+        "03_protein_training.docx::chunk=0",
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "ms": 19.98,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@5",
+      "id": "Q08",
+      "split": "dev",
+      "question": "Сколько работ объединили авторы метаанализа Gardiner и соавторов о кофеине?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=0",
+        "01_caffeine_sleep.md::chunk=1",
+        "05_grade.md::chunk=0",
+        "03_protein_training.docx::chunk=0",
+        "04_sleep_observations.txt::chunk=0"
+      ],
+      "ms": 132.61,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@8",
+      "id": "Q08",
+      "split": "dev",
+      "question": "Сколько работ объединили авторы метаанализа Gardiner и соавторов о кофеине?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "05_grade.md::chunk=0",
+        "03_protein_training.docx::chunk=0",
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "ms": 20.82,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@8",
+      "id": "Q08",
+      "split": "dev",
+      "question": "Сколько работ объединили авторы метаанализа Gardiner и соавторов о кофеине?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=0",
+        "01_caffeine_sleep.md::chunk=1",
+        "05_grade.md::chunk=0",
+        "03_protein_training.docx::chunk=4",
+        "03_protein_training.docx::chunk=0"
+      ],
+      "ms": 208.54,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma@12",
+      "id": "Q08",
+      "split": "dev",
+      "question": "Сколько работ объединили авторы метаанализа Gardiner и соавторов о кофеине?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=0",
+        "04_sleep_observations.txt::chunk=0",
+        "05_grade.md::chunk=0",
+        "03_protein_training.docx::chunk=0",
+        "01_caffeine_sleep.md::chunk=1"
+      ],
+      "ms": 18.01,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@12",
+      "id": "Q08",
+      "split": "dev",
+      "question": "Сколько работ объединили авторы метаанализа Gardiner и соавторов о кофеине?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=0",
+        "01_caffeine_sleep.md::chunk=1",
+        "03_protein_training.docx::chunk=1",
+        "05_grade.md::chunk=0",
+        "03_protein_training.docx::chunk=4"
+      ],
+      "ms": 250.78,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@5",
+      "id": "Q09",
+      "split": "test",
+      "question": "Почему средний эффект кофеина в исследовании не предсказывает мою индивидуальную реакцию?",
+      "gold": [
+        "01_caffeine_sleep.md::chunk=2"
+      ],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=2",
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "02_vitamin_d.md::chunk=2",
+        "02_vitamin_d.md::chunk=1"
+      ],
+      "ms": 135.3,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "rerank",
+      "method": "hybrid_lemma+rerank@5",
+      "id": "Q10",
+      "split": "test",
+      "question": "Как различалась смертность при коротком и длительном сне в наблюдательном обзоре?",
+      "gold": [
+        "04_sleep_observations.txt::chunk=1"
+      ],
+      "top_ids": [
+        "04_sleep_observations.txt::chunk=1",
+        "04_sleep_observations.txt::chunk=2",
+        "04_sleep_observations.txt::chunk=0",
+        "01_caffeine_sleep.md::chunk=1",
+        "01_caffeine_sleep.md::chunk=0"
+      ],
+      "ms": 220.0,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_5": 1.0,
+      "coverage_at_5": 1.0,
+      "candidate_coverage": 1.0
+    },
+    {
+      "group": "diagnostic",
+      "method": "hybrid_lemma",
+      "id": "N01",
+      "split": "diagnostic",
+      "question": "Какую персональную дозу магния принимать для лечения бессонницы?",
+      "gold": [],
+      "top_ids": [
+        "01_caffeine_sleep.md::chunk=2",
+        "02_vitamin_d.md::chunk=2",
+        "03_protein_training.docx::chunk=3",
+        "02_vitamin_d.md::chunk=0",
+        "05_grade.md::chunk=1"
+      ],
+      "ms": 21.1
+    },
+    {
+      "group": "diagnostic",
+      "method": "hybrid_lemma",
+      "id": "N02",
+      "split": "diagnostic",
+      "question": "Как приготовить шоколадный торт?",
+      "gold": [],
+      "top_ids": [
+        "03_protein_training.docx::chunk=0",
+        "03_protein_training.docx::chunk=1",
+        "01_caffeine_sleep.md::chunk=0",
+        "01_caffeine_sleep.md::chunk=2",
+        "05_grade.md::chunk=0"
+      ],
+      "ms": 22.67
+    }
+  ],
+  "environment": {
+    "device": "CPU",
+    "python": "3.12.16",
+    "torch": "2.6.0+cpu",
+    "sentence_transformers": "5.7.0",
+    "transformers": "4.57.6",
+    "threads": 4
+  }
+}

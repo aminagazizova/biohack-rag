@@ -11,7 +11,7 @@ class SearchRequest(BaseModel):
     method: Literal["dense", "bm25", "bm25_lemma", "hybrid", "hybrid_lemma"] = "hybrid_lemma"
     strategy: Strategy = "original"
     rerank: bool = True
-    depth: Literal[5, 8, 12] = 8
+    depth: Literal[3, 5, 8, 12] = 5
     backend: Literal["numpy", "faiss", "qdrant"] = "numpy"
     category: str | None = Field(default=None, max_length=50)
     max_level: int | None = Field(default=None, ge=1, le=5)

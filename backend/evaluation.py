@@ -49,7 +49,9 @@ def record(retriever, question, group, method, ranking, elapsed, candidates=None
     if question["gold"]:
         row.update(metrics(ranked_ids, question["gold"], question.get("required_all", False)))
         if candidates is not None:
-            row["candidate_coverage"] = len(set(ids(retriever, candidates)) & set(question["gold"])) / len(question["gold"])
+            matched = set(ids(retriever, candidates)) & set(question["gold"])
+            row["candidate_coverage"] = (len(matched) / len(question["gold"])
+                                         if question.get("required_all") else float(bool(matched)))
     return row
 
 
@@ -155,6 +157,11 @@ def main():
                   "test": summarize(rows, "test", group)} for group in groups]
     report = {"corpus": "Резервные учебные карточки из работ №7–9", "sha256": fingerprint(chunks),
               "chunks": len(chunks), "groups": summaries, "rows": rows}
+    if REPORT.is_file() and args.group != "all":
+        previous = json.loads(REPORT.read_text(encoding="utf-8"))
+        if previous.get("sha256") == report["sha256"]:
+            report["groups"] = [g for g in previous["groups"] if g["group"] not in groups] + summaries
+            report["rows"] = [r for r in previous["rows"] if r["group"] not in (*groups, "diagnostic")] + rows
     write_json(REPORT, report)
     print(json.dumps(summaries, ensure_ascii=False, indent=2))
 

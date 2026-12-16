@@ -32,4 +32,7 @@ class LocalModel:
 
 @lru_cache(maxsize=2)
 def get_model(name: str) -> LocalModel:
+    if name == "auto":
+        import torch
+        name = "Qwen/Qwen2.5-3B-Instruct" if torch.cuda.is_available() else "Qwen/Qwen2.5-1.5B-Instruct"
     return LocalModel(name)

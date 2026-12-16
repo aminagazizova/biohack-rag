@@ -102,8 +102,7 @@ class Retriever:
         if backend == "qdrant":
             from qdrant_client import models
             result = self.qdrant.query_points("chunks", query=v.tolist(), limit=min(k, len(allowed)),
-                query_filter=models.Filter(must=[models.HasIdCondition(has_id=candidates)]),
-                search_params=models.SearchParams(exact=True))
+                query_filter=models.Filter(must=[models.HasIdCondition(has_id=candidates)]))
             return [int(p.id) for p in result.points]
         scores = self.vectors[candidates] @ v
         return [candidates[i] for i in np.argsort(-scores, kind="stable")[:k]]

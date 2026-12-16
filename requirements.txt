@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sentence-transformers
+rank-bm25
+pymorphy3
+transformers
+numpy
+httpx
+pytest

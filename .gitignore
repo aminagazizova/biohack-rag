@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+node_modules/
+dist/
+.cache/
+models/
+*.faiss
+qdrant_storage/

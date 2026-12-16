@@ -62,6 +62,15 @@ class CoreTests(unittest.TestCase):
         response = answer_question(retriever, SearchRequest(question="Сон", category="wrong"))
         self.assertEqual(response["answer"], NO_ANSWER)
 
+    def test_answer_without_valid_citations(self):
+        retriever = Retriever(load_chunks(CARDS))
+        with patch("backend.service.execute_plan", return_value=[0]), patch("backend.service.get_model") as model:
+            model.return_value.generate.return_value = "Факт [9]."
+            response = answer_question(retriever, SearchRequest(question="Кофеин и сон", rerank=False))
+        self.assertEqual(response["status"], "unverified")
+        self.assertEqual(len(response["sources"]), 1)
+        self.assertEqual(response["cited"], [])
+
     def test_answer_with_valid_sources(self):
         retriever = Retriever(load_chunks(CARDS))
         with patch("backend.service.execute_plan", return_value=[0]), patch("backend.service.get_model") as model:

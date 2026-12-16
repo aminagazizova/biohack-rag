@@ -84,7 +84,7 @@ def choose(rows, group):
     return min(rows, key=score)["method"]
 
 
-def run(retriever, questions, groups, selected=None):
+def run(retriever, questions, groups, selected=None, progress=False):
     selected = selected or {}
     rows = []
     retriever.vectors
@@ -98,6 +98,8 @@ def run(retriever, questions, groups, selected=None):
         get_model(TRANSFORM_MODEL).loaded
 
     for q in questions:
+        if progress:
+            print(f"{q['split']}: {q['id']}", flush=True)
         query = q["question"]
         if q["split"] == "diagnostic":
             result, elapsed = timed(lambda: retriever.search(query))
@@ -149,10 +151,10 @@ def main():
     if any(not set(q["gold"]) <= corpus_ids for q in questions):
         raise ValueError("Разметка не соответствует корпусу")
     retriever = Retriever(chunks)
-    rows = run(retriever, [q for q in questions if q["split"] == "dev"], groups)
+    rows = run(retriever, [q for q in questions if q["split"] == "dev"], groups, progress=True)
     dev = {group: summarize(rows, "dev", group) for group in groups}
     selected = {group: choose(dev[group], group) for group in groups}
-    rows += run(retriever, [q for q in questions if q["split"] != "dev"], groups, selected)
+    rows += run(retriever, [q for q in questions if q["split"] != "dev"], groups, selected, progress=True)
     summaries = [{"group": group, "selected": selected[group], "dev": dev[group],
                   "test": summarize(rows, "test", group)} for group in groups]
     report = {"corpus": "Резервные учебные карточки из работ №7–9", "sha256": fingerprint(chunks),

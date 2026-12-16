@@ -43,7 +43,7 @@ function safeLink(url) {
   }
 }
 
-function renderSource(source, index, cited) {
+function renderSource(source, index, cited, open = false) {
   const card = element("article", undefined, "source");
   card.append(element("span", String(index + 1), "source-number"));
   const body = element("div");
@@ -68,6 +68,7 @@ function renderSource(source, index, cited) {
   if (source.pmid) meta.append(element("span", "PMID " + source.pmid));
   body.append(meta);
   const details = element("details");
+  details.open = open;
   details.append(element("summary", "Фрагмент источника"), element("p", source.text));
   if (source.kind) details.append(element("p", "Тип текста: " + source.kind, "muted"));
   body.append(details);
@@ -78,7 +79,7 @@ function renderSource(source, index, cited) {
 function renderAnswer(result) {
   $("answer-text").textContent = result.answer;
   $("answer-state").textContent = {
-    answered: "По источникам", insufficient: "Недостаточно данных", scope: "Вне области сервиса"
+    answered: "По источникам", insufficient: "Недостаточно данных", unverified: "Ответ не подтверждён", scope: "Вне области сервиса"
   }[result.status] || "";
   const parts = [result.evidence.certainty];
   if (result.evidence.best_design_level) parts.push("Лучший дизайн среди цитируемых: " + result.evidence.best_design_level);
@@ -87,7 +88,7 @@ function renderAnswer(result) {
   if (result.fallback) parts.push("Использован исходный запрос");
   $("answer-meta").textContent = parts.join(" · ");
   $("source-count").textContent = result.sources.length ? "Фрагментов: " + result.sources.length : "Нет источников";
-  $("sources").replaceChildren(...result.sources.map((s, i) => renderSource(s, i, result.cited.includes(i + 1))));
+  $("sources").replaceChildren(...result.sources.map((s, i) => renderSource(s, i, result.cited.includes(i + 1), result.status !== "answered" && i === 0)));
   $("results").hidden = false;
 }
 
@@ -208,6 +209,15 @@ async function loadEvaluation() {
         card.append(element("h3", "Отложенные вопросы"), metricTable(group.test, group.selected));
       }
       items.push(card);
+    }
+    const present = new Set(data.groups.map(group => group.group));
+    for (const [group, label] of Object.entries(groupLabels)) {
+      if (!present.has(group)) {
+        const card = element("article", undefined, "evaluation-card");
+        card.append(element("h2", label), element("p", "Результаты появятся после запуска соответствующего эксперимента."),
+          element("code", "python -m backend.evaluation --group " + group));
+        items.push(card);
+      }
     }
     target.replaceChildren(...items);
   } catch (error) {

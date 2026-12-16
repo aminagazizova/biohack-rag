@@ -10,7 +10,8 @@ class LocalModel:
         import torch
         from transformers import AutoModelForCausalLM, AutoTokenizer
         device = "cuda" if torch.cuda.is_available() else "cpu"
-        dtype = torch.float16 if device == "cuda" else torch.float32
+        compact_cpu = self.name in {"Qwen/Qwen2.5-1.5B-Instruct", "Qwen/Qwen2.5-3B-Instruct"}
+        dtype = torch.float16 if device == "cuda" else torch.bfloat16 if compact_cpu else torch.float32
         tokenizer = AutoTokenizer.from_pretrained(self.name)
         model = AutoModelForCausalLM.from_pretrained(self.name, torch_dtype=dtype).to(device)
         model.eval()

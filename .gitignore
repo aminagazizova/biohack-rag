@@ -11,3 +11,7 @@ dist/
 models/
 *.faiss
 qdrant_storage/
+data/chunks.json
+data/evaluation.json
+data/pubmed_cache.json
+data/local/

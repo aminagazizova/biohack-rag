@@ -1,0 +1,12 @@
+import os
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+CARDS = DATA / "cards.json"
+CORPUS = Path(os.getenv("BIOHACK_CORPUS", DATA / "chunks.json"))
+REPORT = DATA / "evaluation.json"
+EMBED_MODEL = "intfloat/multilingual-e5-small"
+RERANK_MODEL = "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1"
+TRANSFORM_MODEL = os.getenv("BIOHACK_TRANSFORM_MODEL", "Qwen/Qwen2.5-0.5B-Instruct")
+ANSWER_MODEL = os.getenv("BIOHACK_ANSWER_MODEL", "Qwen/Qwen2.5-3B-Instruct")

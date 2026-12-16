@@ -79,7 +79,7 @@ function renderSource(source, index, cited, open = false) {
 function renderAnswer(result) {
   $("answer-text").textContent = result.answer;
   $("answer-state").textContent = {
-    answered: "По источникам", insufficient: "Недостаточно данных", unverified: "Ответ не подтверждён", scope: "Вне области сервиса"
+    answered: "По источникам", insufficient: "Недостаточно данных", unverified: "Ответ не подтверждён", retrieved: "Без генерации", scope: "Вне области сервиса"
   }[result.status] || "";
   const parts = [result.evidence.certainty];
   if (result.evidence.best_design_level) parts.push("Лучший дизайн среди цитируемых: " + result.evidence.best_design_level);

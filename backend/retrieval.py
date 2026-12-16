@@ -2,7 +2,7 @@ import re
 from collections import defaultdict
 from functools import cached_property, lru_cache
 
-from .config import EMBED_MODEL, RERANK_MODEL
+from .config import EMBED_MODEL, RERANK_MODEL, inference_device
 
 METHODS = ("dense", "bm25", "bm25_lemma", "hybrid", "hybrid_lemma")
 
@@ -47,7 +47,7 @@ class Retriever:
     @cached_property
     def encoder(self):
         from sentence_transformers import SentenceTransformer
-        return SentenceTransformer(EMBED_MODEL)
+        return SentenceTransformer(EMBED_MODEL, device=inference_device())
 
     @cached_property
     def vectors(self):
@@ -57,7 +57,7 @@ class Retriever:
     @cached_property
     def cross_encoder(self):
         from sentence_transformers import CrossEncoder
-        return CrossEncoder(RERANK_MODEL, max_length=256)
+        return CrossEncoder(RERANK_MODEL, max_length=256, device=inference_device())
 
     @cached_property
     def faiss_index(self):

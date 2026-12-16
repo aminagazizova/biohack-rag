@@ -1,5 +1,7 @@
 from functools import cached_property, lru_cache
 
+from .config import inference_device
+
 
 class LocalModel:
     def __init__(self, name: str):
@@ -9,14 +11,9 @@ class LocalModel:
     def loaded(self):
         import torch
         from transformers import AutoModelForCausalLM, AutoTokenizer
-        if torch.cuda.is_available():
-            device = "cuda"
-        elif torch.backends.mps.is_available():
-            device = "mps"
-        else:
-            device = "cpu"
+        device = inference_device()
         compact_cpu = self.name in {"Qwen/Qwen2.5-1.5B-Instruct", "Qwen/Qwen2.5-3B-Instruct"}
-        dtype = torch.float16 if device in {"cuda", "mps"} else torch.bfloat16 if compact_cpu else torch.float32
+        dtype = torch.float16 if device == "cuda" else torch.bfloat16 if compact_cpu else torch.float32
         tokenizer = AutoTokenizer.from_pretrained(self.name)
         model = AutoModelForCausalLM.from_pretrained(self.name, torch_dtype=dtype).to(device)
         model.eval()

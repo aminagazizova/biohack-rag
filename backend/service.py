@@ -1,7 +1,7 @@
 import re
 from time import perf_counter
 
-from .config import ANSWER_MODEL
+from .config import ANSWER_MODE, ANSWER_MODEL
 from .llm import get_model
 from .retrieval import Retriever
 from .schemas import SearchRequest
@@ -59,13 +59,16 @@ def answer_question(retriever: Retriever, request: SearchRequest) -> dict:
     sources = [retriever.chunks[i] for i in ids[:5]]
     if not sources:
         answer, cited, status = NO_ANSWER, [], "insufficient"
+    elif ANSWER_MODE == "search":
+        answer = "Найдены подходящие фрагменты. Генерация ответа отключена: ниже показаны результаты поиска, а не сгенерированный вывод."
+        cited, status = [], "retrieved"
     else:
         context = "\n\n".join(
             f"[{n}] {c.get('title', c['source'])}; {c.get('study_label', '')}; "
             f"{c.get('kind', 'фрагмент')}; PMID {c.get('pmid', '')}\n{c['text'][:2500]}"
             for n, c in enumerate(sources, 1))
         answer = get_model(ANSWER_MODEL).generate(SYSTEM,
-            f"Вопрос: {request.question}\n\nИсточники:\n{context}", max_new_tokens=260)
+            f"Вопрос: {request.question}\n\nИсточники:\n{context}", max_new_tokens=128)
         cited = valid_citations(answer, len(sources))
         if "в загруженных источниках недостаточно информации" in answer.lower():
             answer, cited, status = NO_ANSWER, [], "insufficient"

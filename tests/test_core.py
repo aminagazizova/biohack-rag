@@ -71,6 +71,15 @@ class CoreTests(unittest.TestCase):
         self.assertEqual(len(response["sources"]), 1)
         self.assertEqual(response["cited"], [])
 
+    def test_search_only(self):
+        retriever = Retriever(load_chunks(CARDS))
+        with patch("backend.service.ANSWER_MODE", "search"), patch("backend.service.execute_plan", return_value=[0]), patch("backend.service.get_model") as model:
+            response = answer_question(retriever, SearchRequest(question="Кофеин и сон", rerank=False))
+        self.assertEqual(response["status"], "retrieved")
+        self.assertEqual(len(response["sources"]), 1)
+        self.assertEqual(response["cited"], [])
+        model.assert_not_called()
+
     def test_answer_with_valid_sources(self):
         retriever = Retriever(load_chunks(CARDS))
         with patch("backend.service.execute_plan", return_value=[0]), patch("backend.service.get_model") as model:
